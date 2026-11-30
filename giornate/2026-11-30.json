@@ -4,7 +4,7 @@
  "entry": null,
  "stop_id": null,
  "stop_px": null,
- "last_min": 870,
+ "last_min": 900,
  "done": false,
  "trades": [],
  "checks": [
@@ -95,6 +95,15 @@
    "up": 664.55,
    "dn": 625.46,
    "vwap": 657.46,
+   "pos": 0,
+   "segnale": 0
+  },
+  {
+   "m": 900,
+   "close": 659.27,
+   "up": 665.35,
+   "dn": 624.68,
+   "vwap": 657.55,
    "pos": 0,
    "segnale": 0
   }
