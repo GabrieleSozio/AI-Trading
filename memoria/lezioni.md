@@ -188,3 +188,18 @@
 - ERRORE 3 (il più caro): dopo lo stop non ho rientrato sulla rottura vera (10:30 chiusura 5m 655.72 con volume 3x e SPY nuovi min). La regola dopo-perdita (15' + chiusura 5m a nuovo estremo) lo permetteva dalle 10:35. Poi 0b evidente alle 10:40 (656.31 e 654.01 rotti). Mancati ~+300/500 $.
 - Pattern: le false rotture di 0.1 su 1m al bordo di un range (10:15) sono frequenti; la rottura vera arriva con barra 5m larga + volume (10:30: 13.9k vs 2.7-4.6k).
 - REGOLA: setup 2 = chiusura 5m oltre il bordo (o retest dopo chiusura). Stop = oltre l'ultimo swing del RANGE (LH/HL), mai sulla bandiera 1m. Se lo stop strutturale >1.8 $ -> aspetta il retest o salta. Dopo uno stop con direzione confermata dalla rottura vera -> rientro obbligatorio se le condizioni della regola dopo-perdita sono vere.
+
+## Revisione 21/12 (-61.98) onesta
+- 0b preso con checklist formalmente SÌ, ma il contesto non era un trend day: volumi 5m crollati del 90% dopo le 9:45 (festività), discesa a gradini lenti con rimbalzi 1.7 $. 0b nei casi vincenti (13/11) aveva volume e velocità (-16 $ in 50'). AGGIUNTA 0b: serve volume 5m della gamba ≥50% della media delle prime 3 barre 5m; altrimenti è drift, non trend -> niente 0b.
+- Slip 0.56 su ordine a mercato in barra 1m che rimbalzava: il fill era di nuovo SOPRA il livello rotto. Regola esistente (setup 2): fill tornato dentro -> chiudo subito. Vale anche per 0b. L'ho ignorata pensando "rischio piccolo": ma rischio piccolo = stop dentro il rumore (ERRORE N.1, variante slip).
+- Stop 0b "barra di rottura +0.20" in mercato lento = troppo stretto. Lo swing strutturale (675.60) era a 2 $ -> fuori limite -> trade da SALTARE. Il 0b va preso solo se lo swing di rimbalzo precedente +0.30 sta nel rischio.
+- Bene: dopo lo stop nessuna vendetta; scartati 3 long sul range (VWAP/677.8 a <1.5R). Giorni festivi a bassissimo volume: 1 solo tentativo, taglia 1.
+
+
+## Revisione 21/12 (-61.98) onesta
+- Trade: 0b short 10:04, checklist formalmente tutta SÌ, perso in 7'. Poi range 673-677 fino alle 11:30: NON era un trend day.
+- ERRORE 1 (contesto): lunedì prima di Natale, dopo un rally del +8% e il quad witching. Volume 5m crollato da 28k a 1-4k durante la "gamba". Discesa a volume minimo = drift, non trend. La checklist 0b contava le barre e non il volume -> filtro (a) aggiunto al playbook.
+- ERRORE 2 (stop): "max barra di rottura +0.20" = stop dentro il rumore. Era GIÀ vietato dalla lezione del 19/10 ("stop sotto la barra di rottura VIETATO"), ma la regola 0b del 13/11 lo ha reintrodotto. Il 13/11 ha funzionato per fortuna (retest a 0.4). Stop giusto = swing del rimbalzo 675.60+0.30 = 675.90 (~160 $, 1 MNQ): sarebbe stato tenuto (max 676.09? NO, 676.09 > 675.90 -> preso anche lui). Quindi il trade era da NON fare, non da fare con stop più largo.
+- ERRORE 3 (fill): segnale 673.39, fill 673.95 (slip 0.56), SOPRA il livello rotto 673.8. Con il fill tornato dentro, la rottura non esisteva più per il mio prezzo: chiudere subito (ora regola 0b c).
+- Bene: 1 MNQ (livello 672.0 a 1R), niente secondo trade di vendetta nel chop, perdita contenuta a 0.6R di un trade normale.
+- Regole in conflitto nel playbook = rischio reale. Quando aggiungo una regola, cerco nelle lezioni se la contraddice.

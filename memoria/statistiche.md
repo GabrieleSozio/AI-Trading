@@ -202,3 +202,12 @@ Giornata 18/11: 0.00. Saldo 49924.97.
 ## STATO dopo 18/11
 Cumulato fase 2: -77.89 | Trade 31 | W/L 11/20 (35%) | media W +172.09 | media L -101.39 | PF 0.93 | Saldo 49924.97 | min 48290.44 | margine 1634.53 | mancano 3075.03 a 53000.
 Giornate flat ultime 6 sedute: 12/11, 16/11, 18/11 (3 su 6). Range day senza trend = i miei setup (C con SPY divergente, 0b, rottura range) non scattano.
+
+(19/11-18/12: nessun trade registrato in memoria, saldo invariato 49924.97.)
+21/12 | 0b short, bandiera 1m sotto 673.8 (min ven pom.), SPY nuovo min 728.99 | short 1 | 673.95 10:04 (segnale 673.39, slip 0.56 -> fill di nuovo SOPRA il livello rotto) | 674.65 (57) | 674.69 10:11 stop | -61.98 | +0.91/-0.74 | stop "barra di rottura +0.20" dentro il rumore; swing strutturale 675.60. Dopo: rimbalzo a 676.09 (10:17), poi range 673.0-677.25 fino 11:30.
+Contesto 21/12: lunedì prima di Natale, dopo rally +8% in 3 sedute e quad witching. Gap +0.17% (SPY +0.6%). Max 681.47 alle 9:32 (sweep PM max), poi grind giù fino 673.04 (10:08) a volumi crollati (5m: 28k -> 1-4k), poi grind su fino al VWAP 677.25 (10:57) e piatto. Nessun trend vero: rimbalzi 1-2 $ in ogni direzione.
+Giornata 21/12: -61.98. Saldo ~49862.99.
+
+## STATO dopo 21/12
+Cumulato fase 2: -139.87 | Trade 32 | W/L 11/21 (34%) | media W +172.09 (tot +1892.94) | media L -99.49 (tot -2089.80) | PF 0.91 | Saldo ~49862.99 | min 48290.44 | margine ~1572 | mancano ~3137 a 53000.
+Per setup: trend day 0/0b 2W/1L (+486) | rottura range dopo 10:15 6W/6L (-11) | sweep&reclaim/V 2W/3L (+326) | resto invariato.

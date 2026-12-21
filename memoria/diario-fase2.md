@@ -236,3 +236,16 @@ Rischio max 150/trade, giorno -200, max 2 trade. Stop strutturale PRIMA, poi tag
 Seduta: gap +0.49% riempito in 8' (657.06 rotto 9:38). Sweep 656.31->656.00 e rientro 9:39 con SPY che CONFERMAVA il minimo e stop 2.2 $ -> S1 scartato (poi 655.22, giusto). Min 654.00 esatto sul livello 654.01 (9:50, doppio minimo 654.23/654.00, SPY nuovi min) -> V +8 $ fino 662.28 alle 10:00 (doppio max con l'apertura). Range 654-662.3 tutta la mattina, volume IEX bassissimo dopo 10:05: 3° test alto 661.91 (10:20) -> discesa a 655.20 (10:42), minimi crescenti 655.2/655.9/656.6, chop 657-658.7 sotto VWAP fino 11:10.
 Scartati per filtri: S1 (SPY conferma, stop 2.2), short 657.04 10:40 (volume ok ma 656.3/656.0 a <1R, SPY non a nuovi min), 0b short (654 mai rotto), long rimbalzi (VWAP a ~1R).
 Mancato (non era nel playbook): range day fade del 3° test del massimo 661.91-662.28 alle 10:20 con SPY sotto il suo max (733.3 vs 735.01): short ~661.7 stop 662.6 (0.9) -> 655.2 (+6.5 $). E long al doppio minimo 654.0 sul livello (SPY però faceva nuovi min).
+
+## 21/12 – piano
+Contesto: rally +8% in 3 sedute (626->677.8), ven quad witching chiuso al max 677.83. Settimana di Natale (volumi bassi). Gap PM +0.17% (678.94): nessuna direzione. News NVDA miste (Senato export-control, attivisti). Saldo 49924.97, margine 1634.53. Rischio max 150/trade, 200/giorno, max 2 trade.
+Livelli: PM max 679.78 | close/max ven 677.80-677.83 | ven pomeriggio 675.4-676 | 673.8 (min 12:45 ven) | 672.1 (close 03/12) | 669.1.
+S1 C long (9:35-9:55): sweep sotto 677.8 (fino ~676-677) + 1-2 chiusure 5m di nuovo sopra 677.8, SPY NON a nuovi min -> long 1 MNQ, stop 0.30 sotto lo sweep IEX (≤1.8), target 1.8R/ trail se trend.
+S2 C short: spike sopra PM max 679.78 e chiusura 5m di nuovo sotto, SPY NON a nuovi max -> short, stop 0.30 sopra lo sweep, primo target 677.8 se ≥1.5R altrimenti salto.
+S3 0b/trend: dopo 9:50 se ≥6 barre 5m direzionali + 2 livelli rotti + SPY conferma -> bandiera 1m oltre livello rotto.
+S4 dopo 10:15: rottura range 30-60' con chiusura 5m + SPY nuovi estremi, ingresso ≤0.5 dal bordo, target 1.8R. Range day -> setup 4 fade 3° test.
+
+21/12 T1: 0b short 673.95 (segnale 673.39, slip 0.56) stop 674.65 (barra rottura +0.20) -> stop 10:11 a 674.69, -61.98. MFE +0.9 (673.04). Stop dentro il rumore di nuovo: swing strutturale era 675.60 (+0.30=675.90, ~2 $ = fuori limite -> trade da saltare o retest). Mercato festivo, volumi 5m crollati (28k -> 1-4k): grind lento con rimbalzi 0.6-1.7.
+
+## 21/12 (-61.98)
+1 trade 0b short 673.95 (slip 0.56, fill sopra il livello rotto 673.8), stop 674.65 preso 10:11. Giornata pre-Natale a volume crollato: grind giù a 673.04 poi su al VWAP 677.25, range fino 11:30. Errori: volume non controllato, stop sulla barra di rottura (regola 0b in conflitto con lezione 19/10), fill non valido non chiuso. Fase 2: -139.87, 32 trade, 11W/21L.

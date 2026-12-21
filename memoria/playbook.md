@@ -64,3 +64,15 @@ RE-INGRESSO DOPO STOP: se entro 30' arriva la rottura vera nel verso della mia t
 Stato: fase 2 -77.89, saldo 49924.97, margine 1634.53.
 SETUP 4 NUOVO (in prova, 1 MNQ, rischio ≤100): FADE DEL 3° TEST IN RANGE DAY. Condizioni: dopo 10:00 il range di seduta ha ENTRAMBI gli estremi testati ≥2 volte o una V completa (es. 18/11: 654-662.3; 21/10: 720.1-723.5); prezzo torna al 3° test dell'estremo (entro 0.4) con barra 1m di rifiuto; SPY NON a nuovi estremi di seduta in quel verso (≥0.15% lontano). Ingresso al rifiuto, stop 0.5 oltre l'estremo di seduta (≤1.0 $ -> 1 MNQ, ≤0.9 e margine ok -> 2). Target fisso = VWAP se ≥1.5R, altrimenti metà range. Max 1 volta al giorno. Casi a posteriori: 21/10 long 720.3 (+2.5 $), 18/11 short 661.7 (+4 $ al VWAP... VWAP 659 = 2.7 $ = 3R).
 Motivo: 3 flat su 6 sedute sono giorni di range in cui nessun mio setup di trend/rottura scatta. Questo è il setup per QUEL tipo di giornata, non un'eccezione da inventare in diretta.
+
+## AGGIORNAMENTO 21/12
+Stato: fase 2 -139.87 (32 trade, 11W/21L), saldo ~49862.99, margine ~1572.
+0b – filtri aggiunti: (a) volume 5m della gamba ≥50% della media delle prime 3 barre 5m (no drift festivo); (b) stop = swing del rimbalzo precedente +0.30, NON la barra di rottura; se >1.8 $ -> salto; (c) fill tornato oltre il livello rotto -> chiudo subito.
+Settimana di Natale/giorni a volume minimo: max 1 trade, solo setup C o 0 con volume.
+
+## PIANO 22/12 in poi (revisione 21/12)
+- Stato: fase 2 -139.87, saldo 49862.99, margine 1572.55, mancano 3137 a 53000. Coerenza: giorno migliore 310 $.
+- Pre-apertura: misuro il volume delle prime 3 barre 5m. Se dopo 9:45 le barre scendono sotto il 30% di quella media -> niente 0b/setup 2 (giornata festiva in drift); solo setup 4 (fade 3° test in range, rischio ≤100) o C.
+- 0b: stop = swing del rimbalzo +0.30, MAI la barra di rottura. Se lo swing è stato fatto <10' prima in un range di 2-3 $ -> è range, non trend: salto.
+- Ingresso a mercato: se il fill è tornato dalla parte sbagliata del livello rotto -> close_position subito.
+- 1 trade/giorno fino al 02/01, rischio ≤120 $.
