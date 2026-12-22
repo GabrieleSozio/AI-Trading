@@ -211,3 +211,12 @@ Giornata 21/12: -61.98. Saldo ~49862.99.
 ## STATO dopo 21/12
 Cumulato fase 2: -139.87 | Trade 32 | W/L 11/21 (34%) | media W +172.09 (tot +1892.94) | media L -99.49 (tot -2089.80) | PF 0.91 | Saldo ~49862.99 | min 48290.44 | margine ~1572 | mancano ~3137 a 53000.
 Per setup: trend day 0/0b 2W/1L (+486) | rottura range dopo 10:15 6W/6L (-11) | sweep&reclaim/V 2W/3L (+326) | resto invariato.
+
+22/12 | 0 short gap -1.3% (export chip, SMH -4.5%), retest supporto rotto 667.54-667.68, SPY nuovi min | short 1 | 667.07 9:42 (fill 0.5 SOTTO il livello: rischio reale 1.66 = 136 > limite 120) | 668.73 (136) | 668.73 10:18 stop | -137.09 | +1.40/-1.66 | stop su "inizio gamba" 668.43, NON sul LH vero 669.55 (5m 9:35). Barra 10:15 max IEX 668.74 = preso di 0.01, poi 669.65 (10:21). Stop strutturale 669.85 (rischio ~228) -> per regola trade da SALTARE. Dopo: 664.59 alle 11:24 (target 663.65 mai preso).
+Contesto 22/12: gap -1.3% notizia settoriale (chip). Prima barra 5m 670.22->667.69, poi barre SOVRAPPOSTE: range 665.67-670.22 fino 11:05 (non open-drive). Squeeze 10:15-10:25 a 669.65 (LH sotto 670.22, SPY 728.76 sotto il suo max 728.86), poi LH e drift giù fino 664.59. Trade giusto a posteriori: short sul LH 669.65 (10:25-10:33, rifiuto, SPY non a nuovi max) stop 669.95 (~1.2) -> 665.5 a 11:30 = ~+250. Direzione del gap >0.8%: ha vinto (10/11), ma come range con drift, non come trend.
+Giornata 22/12: -137.09. Saldo 49725.90.
+
+## STATO dopo 22/12
+Cumulato fase 2: -276.96 | Trade 33 | W/L 11/22 (33%) | media W +172.09 (tot +1892.94) | media L -101.22 (tot -2226.89) | PF 0.85 | Saldo 49725.90 | min 48290.44 | margine 1435.46 | mancano 3274.10 a 53000.
+Per setup: trend day 0/0b 2W/2L (+349) | rottura range dopo 10:15 6W/6L (-11) | sweep&reclaim/V 2W/3L (+326) | resto invariato.
+Stop non strutturali (micro-bandiera/barra di rottura/inizio gamba) in fase 2: 10 casi (+21/12, +22/12), quasi tutti con direzione giusta. Ultimi 2 giorni: 2 trade, 2 stop di questo tipo, -199.

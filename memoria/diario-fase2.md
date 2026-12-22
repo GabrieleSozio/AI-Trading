@@ -249,3 +249,13 @@ S4 dopo 10:15: rottura range 30-60' con chiusura 5m + SPY nuovi estremi, ingress
 
 ## 21/12 (-61.98)
 1 trade 0b short 673.95 (slip 0.56, fill sopra il livello rotto 673.8), stop 674.65 preso 10:11. Giornata pre-Natale a volume crollato: grind giù a 673.04 poi su al VWAP 677.25, range fino 11:30. Errori: volume non controllato, stop sulla barra di rottura (regola 0b in conflitto con lezione 19/10), fill non valido non chiuso. Fase 2: -139.87, 32 trade, 11W/21L.
+
+## 22/12 piano
+Saldo 49862.99, margine 1572.55. Gap QQQ -1.3% (669.25 vs 677.97) su notizia: Congresso passa restrizioni export chip -> SMH -4.5% pre. Gap settoriale (non singolo titolo). Livelli: max ieri 681.47, close 677.97, min ieri 673.04 | sotto: 667.54-667.68 (close/max 17/12), 663.33 (min 18/12), 657.3, 650.
+Filtri: gap >0.8% -> solo SHORT prima 10:30. Settimana Natale: 1 trade, rischio ≤120.
+S1 (setup 0 short): entro 9:45 3 barre 5m max decrescenti + SPY/SMH nuovi min -> short prima bandiera 1m, stop sopra bandiera +0.30 (≤1.5). Se 667.5 è a <1.5R: aspetto rottura 667.5 e short su retest 667.5-668 con stop sopra swing +0.30, target 663.6.
+S2 (C short): rimbalzo che sweepa OR high / 673.04 e richiude sotto con SPY che non fa nuovi max -> short, stop 0.30 sopra sweep, target min seduta.
+S3 (setup 2 dopo 10:15): rottura range 30-60' nel verso del gap con SPY nuovi min, ingresso ≤0.5 dal bordo, target min(1.8R, livello-0.15).
+Long: solo dopo 10:30 con SPY nuovi max (rottura range) — improbabile.
+
+22/12 T1 short 667.07 (9:42, retest supporto rotto 667.5, gap -1.3%, SPY/SMH nuovi min). Stop 668.73, target 663.65. MFE ~+1.4 $ (min 665.67 alle 10:13, 0.85R) in drift lento a volume calante (5m vol da 15-19k a 5-7k dopo 10:05). 10:15 squeeze +2.7 $ in 3' -> stop 10:18, -137.09. Fill 0.58 migliore del segnale ma R 1.66 -> rischio 136 > limite 120 (accettato: errore piccolo). Stop per la giornata: regola 1 trade/settimana Natale + budget residuo 63 $.

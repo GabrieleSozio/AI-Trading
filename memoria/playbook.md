@@ -76,3 +76,11 @@ Settimana di Natale/giorni a volume minimo: max 1 trade, solo setup C o 0 con vo
 - 0b: stop = swing del rimbalzo +0.30, MAI la barra di rottura. Se lo swing è stato fatto <10' prima in un range di 2-3 $ -> è range, non trend: salto.
 - Ingresso a mercato: se il fill è tornato dalla parte sbagliata del livello rotto -> close_position subito.
 - 1 trade/giorno fino al 02/01, rischio ≤120 $.
+
+## AGGIORNAMENTO 22/12
+Stato: fase 2 -276.96 (33 trade, 11W/22L, 33%, PF 0.85). Saldo 49725.90, margine 1435.46, mancano 3274 a 53000.
+- STOP = ULTIMO SWING 5m OPPOSTO +0.30, scritto nella tesi con l'orario della barra ("LH 5m 9:35 = 669.55"). Se >1.8 $ (o rischio > limite) -> NIENTE trade, aspetto il prossimo LH/HL più vicino. Nessun altro tipo di stop.
+- Setup 0 valido solo se le barre 5m dopo la prima NON si sovrappongono >50% e chiudono nel terzo basso/alto. Barre sovrapposte = range: passo al setup "LH su gap" sotto.
+- SETUP 5 (in prova, gap >0.8%): dopo 10:00, rimbalzo contro gap che fa un LH sotto l'estremo d'apertura (max/min di seduta), barra 1-5m di rifiuto, SPY NON a nuovi estremi contro il gap. Ingresso al rifiuto, stop sopra il LH +0.30 (≤1.5 $), 1 MNQ, target = min di seduta o trail range 30' dopo 11:00. Caso 22/12: 669.65 -> 664.6.
+- Fill peggiore di >0.3 rispetto al livello: rischio reale > limite -> close_position SUBITO (applicare, non solo scrivere).
+- 1 trade/giorno fino al 02/01, rischio ≤120.

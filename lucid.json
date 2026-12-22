@@ -1,7 +1,7 @@
 {
  "phase": "valutazione",
  "attempt": 1,
- "balance": 49862.99,
+ "balance": 49725.9,
  "hwm": 50290.44,
  "floor": 48290.44,
  "locked": false,
@@ -177,6 +177,10 @@
   {
    "day": "2026-12-21",
    "pnl": -61.98
+  },
+  {
+   "day": "2026-12-22",
+   "pnl": -137.09
   }
  ],
  "payout_days": 0,

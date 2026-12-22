@@ -203,3 +203,11 @@
 - ERRORE 3 (fill): segnale 673.39, fill 673.95 (slip 0.56), SOPRA il livello rotto 673.8. Con il fill tornato dentro, la rottura non esisteva più per il mio prezzo: chiudere subito (ora regola 0b c).
 - Bene: 1 MNQ (livello 672.0 a 1R), niente secondo trade di vendetta nel chop, perdita contenuta a 0.6R di un trade normale.
 - Regole in conflitto nel playbook = rischio reale. Quando aggiungo una regola, cerco nelle lezioni se la contraddice.
+
+## Revisione 22/12 (-137.09) onesta
+- Direzione giusta (gap -1.3% chip, chiusura a 665.6 sotto il mio ingresso), trade perso per lo STESSO errore N.1, 2° giorno di fila: stop su "inizio gamba di rottura" 668.43 invece che sul LH vero (max 5m 9:35 = 669.55). Il nome cambia (micro-bandiera, barra di rottura, inizio gamba), l'errore è lo stesso: scelgo lo stop che fa stare il rischio, non quello della struttura. Preso di 0.01 (IEX 668.74), max dopo 669.65.
+- Con stop strutturale (669.85) il rischio era ~228 $ > limite -> il trade andava SALTATO. Non c'era un trade valido alle 9:42.
+- Fill 0.5 sotto il livello (inseguito): rischio reale 136 > limite 120. La regola "ricalcolo R, se > limite chiudo" non l'ho applicata.
+- Lettura: dopo la prima barra 5m (-2.5 $) le barre 5m si sovrapponevano >50% = RANGE, non open-drive. Setup 0 richiede barre che chiudono vicino ai minimi con min decrescenti di ≥0.5; qui min 667.69/667.61/666.67 con max 669.55 in mezzo.
+- Trade giusto mancato (dopo lo stop, ma 1 trade/giorno): short sul LH 669.65 alle 10:25-10:33 (rifiuto sotto il max di seduta 670.22, SPY sotto il suo max) stop ~669.95 -> drift a 664.6. Su gap >0.8%, il secondo test fallito vicino al max di seduta è l'ingresso con stop strutturale corto. Il primo ingresso nella prima mezz'ora ha stop strutturale troppo largo.
+- REGOLA (non nuova, da APPLICARE): nella tesi scrivo prima "ultimo swing 5m opposto = X", stop = X+0.30. Se il numero dello stop nella tesi non è uno swing 5m -> place_trade vietato.
