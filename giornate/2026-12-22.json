@@ -1,0 +1,23 @@
+{
+ "day": "2026-12-22",
+ "pos": 0,
+ "entry": null,
+ "stop_id": null,
+ "stop_px": null,
+ "last_min": 600,
+ "done": false,
+ "trades": [],
+ "checks": [
+  {
+   "m": 600,
+   "close": 667.12,
+   "up": 681.84,
+   "dn": 666.46,
+   "vwap": 667.7,
+   "pos": 0,
+   "segnale": 0
+  }
+ ],
+ "n_entry": 0,
+ "day_peak": 0.0
+}
