@@ -4,7 +4,7 @@
  "entry": null,
  "stop_id": null,
  "stop_px": null,
- "last_min": 630,
+ "last_min": 660,
  "done": false,
  "trades": [],
  "checks": [
@@ -20,6 +20,15 @@
   {
    "m": 630,
    "nota": "barra IEX mancante"
+  },
+  {
+   "m": 660,
+   "close": 670.93,
+   "up": 674.54,
+   "dn": 662.91,
+   "vwap": 670.9,
+   "pos": 0,
+   "segnale": 0
   }
  ],
  "n_entry": 0,
