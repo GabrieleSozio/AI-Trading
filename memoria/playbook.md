@@ -84,3 +84,14 @@ Stato: fase 2 -276.96 (33 trade, 11W/22L, 33%, PF 0.85). Saldo 49725.90, margine
 - SETUP 5 (in prova, gap >0.8%): dopo 10:00, rimbalzo contro gap che fa un LH sotto l'estremo d'apertura (max/min di seduta), barra 1-5m di rifiuto, SPY NON a nuovi estremi contro il gap. Ingresso al rifiuto, stop sopra il LH +0.30 (≤1.5 $), 1 MNQ, target = min di seduta o trail range 30' dopo 11:00. Caso 22/12: 669.65 -> 664.6.
 - Fill peggiore di >0.3 rispetto al livello: rischio reale > limite -> close_position SUBITO (applicare, non solo scrivere).
 - 1 trade/giorno fino al 02/01, rischio ≤120.
+
+## AGGIORNAMENTO 23/12 (flat)
+Stato invariato: fase 2 -276.96, saldo 49725.90, margine 1435.46.
+- DA OSSERVARE (1 caso): FALSA ROTTURA DI UN LIVELLO DEI GIORNI PRECEDENTI dopo un drive (23/12: 673.04 min 21/12 bucato a 673.66, 5m chiusa sotto, SPY doppio max) = C anche dopo 10:00 -> ritorno al VWAP e oltre (+2.5 $). Se ricapita: C short/long ammesso fino 10:30, stop estremo +0.30, rischio ≤150, target VWAP se ≥1.2R.
+- Giornate pre-festive: dopo 10:30 volume 10-20% dell'apertura = chop 2 $ sul VWAP. Non c'è trade dopo 10:30: la finestra utile è 9:35-10:20.
+- 24/12 (chiusura anticipata 13:00) e 31/12: stessa logica, 1 trade max, solo entro 10:30.
+
+## REVISIONE 23/12 – modifiche operative (valgono da 24/12)
+- Rischio max per trade torna a 150 $ (C, 0, 0b, setup 2) anche nei giorni festivi. Il limite festivo è SOLO "1 trade al giorno". Il 120 $ ha bloccato l'unico trade buono del 23/12 (rischio 129, ~+200 mancati).
+- C esteso fino alle 10:30 quando lo sweep è su un livello dei giorni precedenti (min/max/close ultimi 10 giorni) dopo un drive: chiusura 5m di nuovo dentro + SPY senza conferma -> short/long, stop estremo IEX +0.30, target VWAP/min drive se ≥1.2R. (Promosso da "da osservare" a regola in prova, 1 MNQ.)
+- 24/12 (chiusura borsa 13:00): pre-market -> livelli (673.66 max 23/12 / 673.04 min 21/12, 672.9, VWAP ~671, 669.8, 668.2 open, 666.4 min 23/12, 663.4). Finestra 9:35-10:20. 1 trade, rischio ≤150. Se volume 5m dopo 9:45 <30% delle prime 3 barre e nessun C -> flat con motivo scritto.

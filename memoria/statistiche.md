@@ -220,3 +220,11 @@ Giornata 22/12: -137.09. Saldo 49725.90.
 Cumulato fase 2: -276.96 | Trade 33 | W/L 11/22 (33%) | media W +172.09 (tot +1892.94) | media L -101.22 (tot -2226.89) | PF 0.85 | Saldo 49725.90 | min 48290.44 | margine 1435.46 | mancano 3274.10 a 53000.
 Per setup: trend day 0/0b 2W/2L (+349) | rottura range dopo 10:15 6W/6L (-11) | sweep&reclaim/V 2W/3L (+326) | resto invariato.
 Stop non strutturali (micro-bandiera/barra di rottura/inizio gamba) in fase 2: 10 casi (+21/12, +22/12), quasi tutti con direzione giusta. Ultimi 2 giorni: 2 trade, 2 stop di questo tipo, -199.
+
+23/12 | nessun trade (flat) | - | - | - | - | 0.00 | - | antivigilia, volumi 5m dopo 10:30 = 10-20% delle prime 3 barre. Nessun setup conforme: long bandiera sotto 673.04 bloccato (livello a <1.5R, stop strutturale 1.7-2.1 > limite 120); setup 4 long al 3° test 671.4 non confermato (rotto 10:18, stop 670.88 sarebbe stato preso); short retest 671.40 scartato (target <1.5R; sarebbe stato preso a 671.72).
+Mancato a posteriori: C short 10:05 sulla falsa rottura di 673.04 (min 21/12): sweep 673.66, 5m chiusa 672.82 sotto bordo, SPY doppio max 731.55 senza conferma -> 669.82 alle 10:20 (~+2.5 $). Bloccato da rischio 129 > 120 e finestra C 9:35-9:55.
+Contesto 23/12: gap -0.22%. 9:30-9:40 frusta 666.41-669.02, drive 9:40 a 672.91 (SPY nuovi max), bandiera 671.4-672.9, falsa rottura 673.66 (10:01), rottura giù 10:15-10:19 a 669.82, poi 70' di chop 670.5-672.3 sul VWAP a volumi minimi.
+Giornata 23/12: 0.00. Saldo 49725.90.
+
+## STATO dopo 23/12
+Cumulato fase 2: -276.96 | Trade 33 | W/L 11/22 (33%) | media W +172.09 | media L -101.22 | PF 0.85 | Saldo 49725.90 | min 48290.44 | margine 1435.46 | mancano 3274.10 a 53000.

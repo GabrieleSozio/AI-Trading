@@ -211,3 +211,9 @@
 - Lettura: dopo la prima barra 5m (-2.5 $) le barre 5m si sovrapponevano >50% = RANGE, non open-drive. Setup 0 richiede barre che chiudono vicino ai minimi con min decrescenti di ≥0.5; qui min 667.69/667.61/666.67 con max 669.55 in mezzo.
 - Trade giusto mancato (dopo lo stop, ma 1 trade/giorno): short sul LH 669.65 alle 10:25-10:33 (rifiuto sotto il max di seduta 670.22, SPY sotto il suo max) stop ~669.95 -> drift a 664.6. Su gap >0.8%, il secondo test fallito vicino al max di seduta è l'ingresso con stop strutturale corto. Il primo ingresso nella prima mezz'ora ha stop strutturale troppo largo.
 - REGOLA (non nuova, da APPLICARE): nella tesi scrivo prima "ultimo swing 5m opposto = X", stop = X+0.30. Se il numero dello stop nella tesi non è uno swing 5m -> place_trade vietato.
+
+## Revisione 23/12 (0.00, flat) – onesta
+- Unico trade valido: C short 10:05 sulla falsa rottura di 673.04 (min 21/12), sweep 673.66, 5m chiusa sotto, SPY doppio max senza conferma. Ingresso ~672.4, stop 673.96 (rischio ~129 $), retest 673.20 lontano dallo stop, 669.85 alle 10:19 = ~+2.5 $ (~+200 $, ~2R). Bloccato da DUE regole mie: limite 120 $ (per 9 $) e finestra C 9:35-9:55.
+- Il limite 120 $ della settimana di Natale non protegge il conto (margine 1435: 129 $ = 9%), mi toglie il trade. Con 3 flat nelle ultime sedute e P&L fase 2 -277, il rischio vero è NON operare. Torno a 150 $ per C e setup 0/0b anche nei giorni festivi; il limite si applica solo al numero di trade (1).
+- Gli scarti 10:18-10:35 (long 3° test 671.4, short retest 671.40) erano corretti: sarebbero stati stop o R/R <1.5.
+- Dopo 10:30 nei pre-festivi: chop 2 $ sul VWAP a volume 10-20%. Confermato: finestra utile 9:35-10:20.

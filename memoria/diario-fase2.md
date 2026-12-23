@@ -259,3 +259,18 @@ S3 (setup 2 dopo 10:15): rottura range 30-60' nel verso del gap con SPY nuovi mi
 Long: solo dopo 10:30 con SPY nuovi max (rottura range) — improbabile.
 
 22/12 T1 short 667.07 (9:42, retest supporto rotto 667.5, gap -1.3%, SPY/SMH nuovi min). Stop 668.73, target 663.65. MFE ~+1.4 $ (min 665.67 alle 10:13, 0.85R) in drift lento a volume calante (5m vol da 15-19k a 5-7k dopo 10:05). 10:15 squeeze +2.7 $ in 3' -> stop 10:18, -137.09. Fill 0.58 migliore del segnale ma R 1.66 -> rischio 136 > limite 120 (accettato: errore piccolo). Stop per la giornata: regola 1 trade/settimana Natale + budget residuo 63 $.
+
+## 23/12 piano (mer, antivigilia: volumi bassi)
+Saldo 49725.90, margine 1435.46, fase 2 -276.96. PM 667.65 vs close 669.15 = gap -0.22% -> NESSUNA direzione. News: NVDA positive (SpaceX 250B chip 2027) + scandalo smuggling. 1 trade, rischio ≤120 (stop ≤1.45 con 1 MNQ).
+Livelli: 670.21-670.22 (max ieri/AH) | 669.87 PM max / 669.65 LH ieri | 669.15 close | 667.6-668 | 666.0 | 665.4-665.5 | 664.6 | 663.36-663.5 min ieri/base pom.
+S1 C short (9:35-9:55): spinta sopra 669.15-669.9 che fallisce, chiusura 5m di nuovo sotto 669.15, SPY no nuovo max -> short, stop max IEX +0.30 (≤1.45), target 667.6/666.
+S2 C long (9:35-9:55): sweep sotto 666.0/665.4 + chiusura 5m di nuovo sopra, SPY no nuovo min -> long, stop min IEX -0.30, target VWAP/667.6 (≥1.5R).
+S3 dopo 10:00: setup 4 (fade 3° test estremo range, SPY non conferma, stop 0.5 oltre) o setup 2 dopo 10:15 con volume ≥50% media prime 3 barre. STOP = ultimo swing 5m opposto +0.30, con orario.
+23/12 esito: 0 trade, 0.00 $. Motivo flat: giornata pre-festiva, nessun setup conforme (dettagli in statistiche); dopo 10:30 volumi ~10-20% dell'apertura e chop 2 $ sul VWAP. Due ipotesi scartate sarebbero state stop (setup 4 long 671.4, short retest 671.40). Mancato: C short falsa rottura 673.66 alle 10:05 (~+200), bloccato da rischio 129>120.
+Per 24/12 (chiusura 13:00): livelli 673.66/673.04, 672.9, VWAP ~671, 669.82, 669.15-669.0, 666.41. Solo 9:35-10:30, 1 trade, C o falsa rottura di livello dei giorni precedenti.
+
+## 23/12 esito (revisione)
+0 trade, 0.00 $. Saldo 49725.90, margine 1435.46, fase 2 -276.96 (33 trade, 11W/22L, PF 0.85), mancano 3274.10 a 53000.
+Seduta: gap -0.22%, frusta 666.41-669.02 fino 9:39, drive +4.5 $ a 672.91 (9:44), bandiera 671.4-672.9, falsa rottura 673.66 (10:01) su min 21/12 673.04, rottura giù 10:15-10:19 a 669.82, poi chop 670.5-672.3 sul VWAP a volumi minimi fino 11:30.
+Mancato: C short 10:05 (~672.4, stop 673.96, rischio 129) -> 669.85 = ~+200. Bloccato dal mio limite 120 $ e dalla finestra C fino 9:55. Correzione: rischio 150 anche nei festivi, C su livelli dei giorni precedenti fino 10:30.
+Per 24/12 (mezza giornata): 1 trade, finestra 9:35-10:20, piano C sui livelli 673.0-673.7 / 666.4-668.2.
