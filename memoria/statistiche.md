@@ -228,3 +228,15 @@ Giornata 23/12: 0.00. Saldo 49725.90.
 
 ## STATO dopo 23/12
 Cumulato fase 2: -276.96 | Trade 33 | W/L 11/22 (33%) | media W +172.09 | media L -101.22 | PF 0.85 | Saldo 49725.90 | min 48290.44 | margine 1435.46 | mancano 3274.10 a 53000.
+
+## 24/12: +93.63 (1 trade, 1W). Setup: retest livello chiave rotto (da osservare -> 2° caso positivo dopo 12/11 a posteriori).
+Fase 2 cumulato: -183.33 | 34 trade, 12W/22L (35%) | saldo ~49819.53 | margine 1529 | mancano ~3180 a 53000.
+
+24/12 | 6 retest livello chiave rotto 681.47 (max 21/12 = max 1 mese), doppio HL 681.10/681.12, SPY nuovi max sulla gamba | long 1 | 681.82 9:49 | 680.82 (82) | 682.98 11:24 man | +93.63 | +1.63/-0.7 circa | stop mai minacciato; target 684.0 (2.2R) mai preso in grind festivo (max 683.45 11:14); target 1.6R (683.42) = +131
+Contesto 24/12: chiusura borsa 13:00, gap +0.28%. Spinta 9:30-9:37 a 681.51 (sweep del max 21/12 CON SPY a nuovi max -> rottura vera, non C), retest 681.10-681.12 9:40-9:46, ripresa; poi range 682.0-683.3 dalle 10:05 alle 11:10 a volume 20-35% dell'apertura.
+
+## STATO dopo 24/12 (sostituisce i precedenti)
+Cumulato fase 2: -183.33 | Trade 34 | W/L 12/22 (35%) | media W +165.55 (tot +1986.57) | media L -101.22 (tot -2226.89) | PF 0.89 | Saldo 49819.53 | min 48290.44 | margine 1529.09 | mancano 3180.47 a 53000.
+Settimana 21-24/12: -105.44 (21/12 -61.98, 22/12 -137.09, 23/12 0, 24/12 +93.63).
+Per setup: trend day 0/0b 2W/2L (+349) | rottura range dopo 10:15 6W/6L (-11) | sweep&reclaim/V 2W/3L (+326) | retest livello chiave rotto (6) 1W (+94) | gap&go A 0W/2L (-137) | bandiera short 1W (+29) | trappola->reverse 0W/5L (-346) | pullback VWAP 0W/3L (-322) | gap fade B 0W/1L (-164).
+Gestione target: trade chiusi a mano a fine sessione sotto target fisso: 24/12 (+1.16R su MFE 1.63R). Giorni a volume in calo: MFE tipico 1.5-2R -> target 1.6R.

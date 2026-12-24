@@ -95,3 +95,15 @@ Stato invariato: fase 2 -276.96, saldo 49725.90, margine 1435.46.
 - Rischio max per trade torna a 150 $ (C, 0, 0b, setup 2) anche nei giorni festivi. Il limite festivo è SOLO "1 trade al giorno". Il 120 $ ha bloccato l'unico trade buono del 23/12 (rischio 129, ~+200 mancati).
 - C esteso fino alle 10:30 quando lo sweep è su un livello dei giorni precedenti (min/max/close ultimi 10 giorni) dopo un drive: chiusura 5m di nuovo dentro + SPY senza conferma -> short/long, stop estremo IEX +0.30, target VWAP/min drive se ≥1.2R. (Promosso da "da osservare" a regola in prova, 1 MNQ.)
 - 24/12 (chiusura borsa 13:00): pre-market -> livelli (673.66 max 23/12 / 673.04 min 21/12, 672.9, VWAP ~671, 669.8, 668.2 open, 666.4 min 23/12, 663.4). Finestra 9:35-10:20. 1 trade, rischio ≤150. Se volume 5m dopo 9:45 <30% delle prime 3 barre e nessun C -> flat con motivo scritto.
+
+## AGGIORNAMENTO 24/12 (+93.63)
+Stato: fase 2 -183.33 (34 trade, 12W/22L). Saldo ~49819.53, margine 1529. Scadenza 06/11 già passata: obiettivo resta P&L positivo e 53.000.
+SETUP 6 (in prova, 1W reale + 12/11 a posteriori): RETEST DEL LIVELLO CHIAVE ROTTO. Rottura di un max/min dei giorni precedenti (meglio se estremo di 1 mese = aria libera) con SPY a nuovi estremi sulla gamba di rottura; pullback ≤1.2 $ che torna entro 0.5 dal livello e fa HL/LH 5m sopra/sotto; ingresso alla prima barra 1m di ripresa. Stop = HL 5m -0.30 (≤1.2 $ -> 1 MNQ; ≤0.9 -> 2). Ammesso dalle 9:40 anche se gap <0.6%.
+Gestione: in giornata a volume in calo (barre 5m <40% delle prime 3) il target 2.2R non arriva: target = 1.6R o max di seduta +0.2. 24/12: target 1.6R (683.42) sarebbe stato preso alle 11:13 (+131 invece di +94).
+
+## REVISIONE 24/12 – modifiche operative (da 28/12)
+Stato: fase 2 -183.33 (34 trade, 12W/22L, 35%, PF 0.89). Saldo 49819.53, margine 1529.09, mancano 3180 a 53000.
+- TARGET PER REGIME: volume 5m dopo 9:45 <40% delle prime 3 barre (festivi, chop) -> target fisso 1.6R o max/min di seduta ±0.10, il minore. Volume normale -> regole esistenti (setup 2: 1.8R; 0/0b: livello strutturale/trail).
+- Trade aperto da ≥30' a ≥+1R senza nuovo estremo e volume in calo -> modify_target all'estremo di seduta -0.10 (regola, non micro-trail).
+- Setup 6 (retest livello chiave rotto) in prova: 1W. Checklist: livello dei giorni precedenti rotto con SPY a nuovi estremi sulla gamba | pullback ≤1.2 $ entro 0.5 dal livello | HL/LH 5m | stop HL/LH 5m ∓0.30 ≤1.2 $ | livello successivo ≥1.5R. 2 MNQ solo se stop ≤0.9.
+- 28-31/12 (settimana festiva): max 1 trade/giorno fino al 31/12, rischio ≤150, finestra preferita 9:35-10:20. Dal 04/01 torno a max 2 trade.

@@ -217,3 +217,15 @@
 - Il limite 120 $ della settimana di Natale non protegge il conto (margine 1435: 129 $ = 9%), mi toglie il trade. Con 3 flat nelle ultime sedute e P&L fase 2 -277, il rischio vero è NON operare. Torno a 150 $ per C e setup 0/0b anche nei giorni festivi; il limite si applica solo al numero di trade (1).
 - Gli scarti 10:18-10:35 (long 3° test 671.4, short retest 671.40) erano corretti: sarebbero stati stop o R/R <1.5.
 - Dopo 10:30 nei pre-festivi: chop 2 $ sul VWAP a volume 10-20%. Confermato: finestra utile 9:35-10:20.
+
+## 24/12 (+93.63)
+- Bene: C short sullo sweep 681.51 scartato perché SPY confermava (era rottura vera). Poi long sul retest del livello rotto con HL e stop strutturale: mai minacciato.
+- Migliorabile: target 2.2R in giornata festiva a volume calante non arriva; 1.6R (683.42) preso alle 11:13 = +131. In giorni a volume <40% dell'apertura: target ≤1.6R o max seduta.
+- Retest del livello chiave rotto (12/11 a posteriori, 24/12 reale) = 2/2: promosso a setup 6 in prova.
+
+## Revisione 24/12 (+93.63) onesta
+- Bene: C short sul sweep 681.51 scartato perché SPY faceva nuovi max (filtro rispettato: era la rottura vera). Ingresso sul retest del livello rotto entro 0.35, stop strutturale sotto HL 5m (non micro-bandiera), mai minacciato. 1 MNQ corretto (stop 1.0 > 0.9). 1 solo trade in giornata festiva, nessun modify_stop senza regola.
+- Deviazione dichiarata nella tesi (setup 2 prima delle 10:15 / "da osservare"): ha funzionato, ma 2 casi (1 reale + 12/11 a posteriori) non sono statistica -> setup 6 resta IN PROVA, 1 MNQ.
+- Male: target 2.2R in un giorno festivo a volume in calo. La regola del 23/10 (MFE dopo 10:30 = 1.5-2R) valeva anche qui: max 683.45 = 1.63R. Con target 1.6R +131 invece di +94 (-37 $ lasciati). Il target va scelto sul REGIME DI VOLUME, non sull'aria libera del grafico.
+- Dopo 10:05 il trade è rimasto 65' in range 682-683.3: in giornata festiva la mossa finisce nei primi 15-20' dopo l'ingresso. Se dopo 30' dall'ingresso il trade è ≥+1R e il volume è <40% dell'apertura -> target abbassato al max di seduta -0.10 (modify_target), non aspettare 11:24.
+- La settimana è comunque -105: due stop non strutturali (21-22/12) costano più di quanto rende un buon trade a 1 MNQ. L'unico modo di recuperare 3180 $ è (a) zero trade fuori filtro, (b) 2 MNQ sui setup 0/0b/6 conformi quando lo stop strutturale ≤0.9.

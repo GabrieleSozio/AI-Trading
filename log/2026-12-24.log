@@ -1,0 +1,5 @@
+2026-12-24 07:00:02 ET | avvio (riavvii 0)
+2026-12-24 09:49:19 ET | INGRESSO long 1 MNQ-eq (82 QQQ) a 681.82, stop 680.82, target 684.0 — Retest del livello chiave rotto 681.47 (max 21/12 = max da 1 mese, aria libera fino ~688) tenuto con doppio HL 681.10/681.12 (9:40, 9:45) e rifiuto 9:47-48; SPY
+2026-12-24 11:24:13 ET | USCITA (chiusura decisa dal trader: Ultimi 5' di sessione: chiusura manuale da playbook) long 1 MNQ-eq a 682.98: +93.63 $
+2026-12-24 11:30:02 ET | LUCID: giornata 2026-12-24: +93.63 $, saldo 49819.53 $
+2026-12-24 11:30:40 ET | FINE: 1 trade, +93.63 $, chiamate API 67, costo 2.06 $
