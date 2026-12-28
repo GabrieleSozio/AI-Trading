@@ -240,3 +240,13 @@ Cumulato fase 2: -183.33 | Trade 34 | W/L 12/22 (35%) | media W +165.55 (tot +19
 Settimana 21-24/12: -105.44 (21/12 -61.98, 22/12 -137.09, 23/12 0, 24/12 +93.63).
 Per setup: trend day 0/0b 2W/2L (+349) | rottura range dopo 10:15 6W/6L (-11) | sweep&reclaim/V 2W/3L (+326) | retest livello chiave rotto (6) 1W (+94) | gap&go A 0W/2L (-137) | bandiera short 1W (+29) | trappola->reverse 0W/5L (-346) | pullback VWAP 0W/3L (-322) | gap fade B 0W/1L (-164).
 Gestione target: trade chiusi a mano a fine sessione sotto target fisso: 24/12 (+1.16R su MFE 1.63R). Giorni a volume in calo: MFE tipico 1.5-2R -> target 1.6R.
+
+28/12 | 0 short gap -0.79% (export chip), rottura 673.04 (min 21/12) | short 1 | 672.92 9:43 (sulla barra di rottura, 0.6 oltre la bandiera) | 674.19 LH 9:40 +0.30 (~105) | 674.13 9:50 stop | -100.87 | +0.72/-1.27 | FILTRO VIOLATO: barre 5m 9:30/9:35 sovrapposte ~55% (= range, non drive). Min 672.20 (9:40-9:43) poi 5m 9:45 chiusa 673.74 SOPRA 673.04 con SPY senza nuovo min (734.80 vs 734.79) = S2 C LONG DEL PIANO scattato mentre ero ancora short. C teorico: long 673.74, stop 671.90 (151), target 677.0 preso 10:10-10:15 (max 677.16) = ~+265.
+Contesto 28/12: gap -0.79% (QQQ più debole di SPY -0.44%). Sweep 673.04 -> V +5 $ fino 677.16 (10:15) = gap riempito al 50%, poi drift giù 674.0-675.2 fino 11:30 a volumi 20-40% dell'apertura. Gap 0.6-0.8% = direzione NON affidabile (come 20/10 -0.37%, 12/11).
+Giornata 28/12: -100.87. Saldo 49718.66.
+
+## STATO dopo 28/12 (fonte = saldo; inizio fase 2 50002.86)
+Cumulato fase 2: -284.20 | Trade 35 | W/L 12/23 (34%) | media W ~+165.5 (tot 1986.57) | media L ~-101.2 (tot -2327.76) | PF ~0.85 | Saldo 49718.66 | min 48290.44 | margine 1428.22 | mancano 3281.34 a 53000.
+(Nota: somma W+L dalle righe = -341; differenza ~57 $ = errori/costi in righe vecchie. Il cumulato ufficiale è dal saldo.)
+Per setup: trend day 0/0b 2W/3L (+248) | rottura range dopo 10:15 6W/6L (-11) | sweep&reclaim/V (C) 2W/3L (+326) | retest livello 6 1W (+94) | resto invariato.
+Setup C del piano scattato e NON preso: 20/10, 23/10, 16/11, 23/12, 28/12 = 5 casi, ~+1.100 $ teorici. Setup 0 con filtro violato: 22/12, 28/12 = -238.

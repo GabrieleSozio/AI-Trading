@@ -1,0 +1,5 @@
+2026-12-28 07:00:02 ET | avvio (riavvii 0)
+2026-12-28 09:43:22 ET | INGRESSO short 1 MNQ-eq (82 QQQ) a 672.92, stop 674.19, target 669.45 — Setup 0 short (gap -0.69% su notizia export chip, QQQ più debole di SPY). Filtri: gap ≥0.6 SÌ; 3 barre 5m max decrescenti 676.11/675.49/673.89 SÌ; SPY min sedut
+2026-12-28 09:50:51 ET | USCITA (stop o target sul server) short 1 MNQ-eq a 674.13: -100.87 $
+2026-12-28 11:30:03 ET | LUCID: giornata 2026-12-28: -100.87 $, saldo 49718.66 $
+2026-12-28 11:30:50 ET | FINE: 1 trade, -100.87 $, chiamate API 45, costo 1.08 $

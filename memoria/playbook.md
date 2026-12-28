@@ -107,3 +107,11 @@ Stato: fase 2 -183.33 (34 trade, 12W/22L, 35%, PF 0.89). Saldo 49819.53, margine
 - Trade aperto da ≥30' a ≥+1R senza nuovo estremo e volume in calo -> modify_target all'estremo di seduta -0.10 (regola, non micro-trail).
 - Setup 6 (retest livello chiave rotto) in prova: 1W. Checklist: livello dei giorni precedenti rotto con SPY a nuovi estremi sulla gamba | pullback ≤1.2 $ entro 0.5 dal livello | HL/LH 5m | stop HL/LH 5m ∓0.30 ≤1.2 $ | livello successivo ≥1.5R. 2 MNQ solo se stop ≤0.9.
 - 28-31/12 (settimana festiva): max 1 trade/giorno fino al 31/12, rischio ≤150, finestra preferita 9:35-10:20. Dal 04/01 torno a max 2 trade.
+
+## REVISIONE 28/12 – modifiche operative (da 29/12)
+Stato: fase 2 -284.20 (35 trade, 12W/23L, 34%, PF ~0.85). Saldo 49718.66, margine 1428.22, mancano 3281 a 53000.
+- SETUP 0 SOLO CON GAP ≥0.8% (non 0.6). Gap 0.6-0.8% = nessuna direzione: si gioca solo C (sweep + rientro) o setup 6.
+- SETUP 0: ingresso SOLO su bandiera/retest 1m ≤0.3 oltre il livello, mai sulla barra di rottura. Il filtro "barre 5m sovrapposte ≤50%" si verifica SCRIVENDO i numeri (max/min delle 2 barre) nella tesi.
+- PRIORITÀ C: nei primi 25' se un livello dei giorni precedenti è sotto/sopra di ≤3 $, NON entro nel verso della rottura prima della chiusura 5m dopo lo sweep. Se la 5m chiude di nuovo dentro + SPY senza nuovo estremo -> C. Se chiude oltre + SPY conferma -> 0/6 sul retest. Aspettare quella chiusura 5m costa al massimo 5' e decide il lato.
+- ECCEZIONE alla regola festiva "1 trade/giorno": se il 1° trade va a stop e scatta lo scenario OPPOSTO già scritto nel piano (C completo), è ammesso 1 trade in più, 1 MNQ, rischio ≤150 (non è flip impulsivo: è pre-scritto). Perdita max giorno 250.
+- Setup C stop fino a 1.85 $ ammesso se rischio ≤155 e target ≥1.5R (28/12: 1.84 -> +265 mancati).

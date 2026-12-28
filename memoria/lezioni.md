@@ -229,3 +229,8 @@
 - Male: target 2.2R in un giorno festivo a volume in calo. La regola del 23/10 (MFE dopo 10:30 = 1.5-2R) valeva anche qui: max 683.45 = 1.63R. Con target 1.6R +131 invece di +94 (-37 $ lasciati). Il target va scelto sul REGIME DI VOLUME, non sull'aria libera del grafico.
 - Dopo 10:05 il trade è rimasto 65' in range 682-683.3: in giornata festiva la mossa finisce nei primi 15-20' dopo l'ingresso. Se dopo 30' dall'ingresso il trade è ≥+1R e il volume è <40% dell'apertura -> target abbassato al max di seduta -0.10 (modify_target), non aspettare 11:24.
 - La settimana è comunque -105: due stop non strutturali (21-22/12) costano più di quanto rende un buon trade a 1 MNQ. L'unico modo di recuperare 3180 $ è (a) zero trade fuori filtro, (b) 2 MNQ sui setup 0/0b/6 conformi quando lo stop strutturale ≤0.9.
+
+## 28/12 (-100.87)
+- Gap 0.6-0.8% non dà direzione: il setup 0 lì è un'ipotesi, non un trade. 2 setup 0 con filtro violato di fila (22/12, 28/12) = -238.
+- Vicino a un livello dei giorni precedenti nei primi 25', la chiusura 5m DOPO lo sweep decide il lato. Entrare sulla rottura prima di quella chiusura = scommessa 50/50 con stop nel rumore.
+- Il C è il mio setup più redditizio a posteriori (5 mancati, ~+1.100 $). Il problema non è la lettura: è che prendo il lato sbagliato o arrivo tardi. Quando il piano ha due lati, il primo trade deve essere quello con TUTTI i filtri SÌ, non quello che arriva prima.
