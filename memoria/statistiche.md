@@ -250,3 +250,19 @@ Cumulato fase 2: -284.20 | Trade 35 | W/L 12/23 (34%) | media W ~+165.5 (tot 198
 (Nota: somma W+L dalle righe = -341; differenza ~57 $ = errori/costi in righe vecchie. Il cumulato ufficiale è dal saldo.)
 Per setup: trend day 0/0b 2W/3L (+248) | rottura range dopo 10:15 6W/6L (-11) | sweep&reclaim/V (C) 2W/3L (+326) | retest livello 6 1W (+94) | resto invariato.
 Setup C del piano scattato e NON preso: 20/10, 23/10, 16/11, 23/12, 28/12 = 5 casi, ~+1.100 $ teorici. Setup 0 con filtro violato: 22/12, 28/12 = -238.
+
+
+29/12 | nessun trade registrato | 0.00 | saldo invariato 49718.66.
+30/12 | nessun trade (flat) | 0.00 | gap +0.25%, range 675-677.8 fino 10:27 a volume 15-30%, poi rottura 10:28 con SPY nuovo min -> 671.75 (10:37), base 671.75-673.87, nuovo min 671.29 alle 11:14. Mancato: setup 2 short alla chiusura 5m 10:25 (675.47, 0.4 sotto il bordo 675.87, stop LH 10:24 676.77+0.30 = 1.6 $) -> 671.75 = ~2.3R (~+300). Bloccato SOLO dal filtro volume 2x (era 1.08x) con SPY che rompeva il suo min nello stesso minuto.
+## STATO dopo 30/12
+Cumulato fase 2: -284.20 | Trade 35 | W/L 12/23 (34%) | Saldo 49718.66 | min 48290.44 | margine 1428.22 | mancano 3281.34 a 53000.
+Flat nelle ultime sedute festive: 23/12, 29/12, 30/12. Su 3 giornate festive flat, 2 con un trade teorico +250/300 bloccato da UN filtro (rischio 120 il 23/12, volume 2x oggi).
+
+
+28/12 | 0 short sotto 673.04 (filtro barre sovrapposte violato) | short 1 | 672.92 9:43 | 674.19 (~104) | ~674.2 9:50 stop | -100.87 | +0.7/-1.3 | poi C long del piano (V a 677.16) mancato ~+265
+29/12 | nessun trade registrato | 0.00
+30/12 | nessun trade (flat) | - | - | - | - | 0.00 | - | setup 2 short volume basso mancato: close 5m 10:25 675.47 sotto compressione 675.87, SPY rompe min ieri, stop LH 677.07 (1.6) -> min 671.75 = +2.3R (~+300). Bloccato solo dal filtro volume 2x (1.08x).
+
+## STATO dopo 30/12
+Cumulato fase 2: -284.20 | Trade 35 | W/L 12/23 (34%) | media W ~+165.6 (tot ~+1986.6) | media L ~-101.2 (tot ~-2327.8) | PF ~0.85 | Saldo 49718.66 | min 48290.44 | margine 1428.22 | mancano 3281.34 a 53000.
+Flat con setup scattato e mancato (stima a posteriori): 12/11 ~+265, 16/11 ~+280, 23/12 ~+200, 28/12 C ~+265, 30/12 ~+300 = ~+1310 non incassati. Più del totale delle perdite da filtri violati. Il collo di bottiglia ora è l'ESECUZIONE dei setup validi, non la selezione.

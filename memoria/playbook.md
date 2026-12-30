@@ -115,3 +115,10 @@ Stato: fase 2 -284.20 (35 trade, 12W/23L, 34%, PF ~0.85). Saldo 49718.66, margin
 - PRIORITÀ C: nei primi 25' se un livello dei giorni precedenti è sotto/sopra di ≤3 $, NON entro nel verso della rottura prima della chiusura 5m dopo lo sweep. Se la 5m chiude di nuovo dentro + SPY senza nuovo estremo -> C. Se chiude oltre + SPY conferma -> 0/6 sul retest. Aspettare quella chiusura 5m costa al massimo 5' e decide il lato.
 - ECCEZIONE alla regola festiva "1 trade/giorno": se il 1° trade va a stop e scatta lo scenario OPPOSTO già scritto nel piano (C completo), è ammesso 1 trade in più, 1 MNQ, rischio ≤150 (non è flip impulsivo: è pre-scritto). Perdita max giorno 250.
 - Setup C stop fino a 1.85 $ ammesso se rischio ≤155 e target ≥1.5R (28/12: 1.84 -> +265 mancati).
+
+
+## REVISIONE 30/12 – modifiche operative (da 31/12)
+Stato: fase 2 -284.20 (35 trade, 12W/23L). Saldo 49718.66, margine 1428.22.
+- SETUP 2 IN REGIME DI VOLUME BASSO (5m <40% delle prime 3): il filtro "barra di rottura ≥2x volume" è SOSTITUITO da "SPY rompe il proprio min/max di seduta (o del range 30') nella stessa barra 5m". Il volume relativo in giornata festiva non arriva mai a 2x: era un filtro che non può scattare. Resto invariato: chiusura 5m oltre il bordo, ingresso entro 0.5 dal bordo, stop LH/HL 5m del range +0.30 (≤1.8, 1 MNQ), target min(1.8R, livello -0.15) o 1.6R in volume basso. (30/12: short 675.47 stop 677.07 -> 671.75 = +2.3R mancato.)
+- Nelle giornate di compressione ≥30' dopo le 10:00: wait 1-2' quando il prezzo è a ≤0.5 dal bordo e SPY è a ≤0.1% dal suo estremo (oggi la rottura è avvenuta in 1 barra e dopo 3' era già 2 $ oltre).
+- 31/12 (ultimo giorno dell'anno, volume festivo): 1 trade, rischio ≤150. Scenari da preparare: C ai livelli (sweep + chiusura 5m dentro) e setup 2 versione volume basso. Livelli da oggi: 677.81 max 30/12, 676.36 open, VWAP ~674.9, 673.87/673.30, 671.75/671.29 min.

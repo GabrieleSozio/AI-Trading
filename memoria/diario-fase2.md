@@ -33,3 +33,18 @@ Regola festiva: 1 trade/giorno -> resto flat, osservo.
 Dopo lo stop: 5m 9:45 chiusa 673.74 sopra 673.04, SPY senza nuovo min = S2 C long del MIO piano, scattato mentre ero short. V fino 677.16 (10:15), poi drift 674-675 a basso volume. C teorico ~+265.
 Onestamente: avevo scritto entrambi i lati e ho scelto quello con il filtro violato (barre sovrapposte, gap <0.8%, ingresso sulla barra di rottura). Quinto C del piano non preso in fase 2.
 Domani (29/12): setup 0 solo con gap ≥0.8%; nei primi 25' vicino a un livello dei giorni precedenti aspetto la chiusura 5m dopo lo sweep, che decide il lato (C o 0/6). Se il 1° trade va a stop e scatta il C opposto pre-scritto, è ammesso un 2° trade.
+
+## 29/12 – nessun trade registrato (saldo invariato 49718.66).
+
+## 30/12 – PIANO
+PM QQQ 678.1 (gap +0.5% su close 674.69) -> nessuna direzione, niente setup 0. Nessuna notizia rilevante. SPY close 736.21, max 29/12 738.63.
+Livelli: 683.45 | 681.47 | 680.77 close 24/12 | 679.31-679.33 DOPPIO MAX 28-29/12 | 677.2-678 cluster | 676.55 open 29/12 | 674.69 close | 673.30 min 29/12 | 673.04 | 672.20.
+S1 C SHORT: sweep 679.33 + chiusura 5m di nuovo sotto 679.3, SPY senza nuovo max -> short, stop max IEX +0.30 (≤1.85), target VWAP/677.2 se ≥1.5R.
+S2 SETUP 6 LONG: chiusura 5m sopra 679.33 con SPY nuovi max, pullback entro 0.5 dal livello con HL 5m -> long alla ripresa 1m, stop HL -0.30 (≤1.2), target 680.7/681.4 (1.6R se volume basso).
+S3 C LONG su gap fill: discesa a 674.7-676.5 con sweep di 676.55 o 674.69 + chiusura 5m di nuovo sopra, SPY senza nuovo min -> long, stop min IEX -0.30, target VWAP.
+1 trade (2° solo se scenario opposto pre-scritto dopo stop), rischio ≤150, finestra 9:35-10:20 (C fino 10:30).
+
+## 30/12 – RISULTATO: FLAT (0 trade). Fase 2 invariata -284.20, saldo 49718.66.
+Seduta: open 676.36 (gap +0.25%), 9:30-10:27 range 675.02-677.81 poi compressione 675.87-677.02 (10:00-10:27), volume 5m 15-30% dell'apertura. 10:28 rottura ribassista: 674.69/673.30/673.04/672.20 cadono in 8', SPY nuovi min (rotto min ieri 734.55). Min 671.75 alle 10:37, martello 5m 10:35 (close 673.53), poi base 671.75-673.87 fino 11:08 e nuovo min 671.29 alle 11:14 a volume minimo.
+Perché flat (filtri, non paura): S1/S2 mai attivati (max 677.81, mai vicino a 679.3). S3 C long: nessuno sweep di 674.69 prima delle 10:30. Rottura 10:25-10:30: barra 5m 10:25 chiusa 675.47 (0.4 sotto il bordo) con volume 1.08x la media 6 barre (<2x) -> setup 2 non valido; barra 10:30 1.7x ma già 2.2 $ oltre il bordo. Retest setup 6: pullback 1.83 $ >1.2. Long al martello: SPY a nuovi min (filtro). Short sulla rottura 671.75 alle 11:10: stop LH 5m 11:00 +0.30 = 1.97 $ >1.8.
+Mancato a posteriori: short 675.47 (close 10:25) stop 677.07 (LH 10:24 +0.30, 1.6 $) -> min 671.75 = +3.7 $ = 2.3R (~+300 con 1 MNQ). Unico filtro che lo bloccava: volume barra di rottura 2x.
