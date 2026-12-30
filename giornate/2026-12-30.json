@@ -1,10 +1,10 @@
 {
  "day": "2026-12-30",
- "pos": 0,
- "entry": null,
- "stop_id": null,
- "stop_px": null,
- "last_min": 810,
+ "pos": -1,
+ "entry": 668.303902,
+ "stop_id": "fe337d50-8b61-47b4-8ab4-bd23624dd26f",
+ "stop_px": 672.38,
+ "last_min": 840,
  "done": false,
  "trades": [],
  "checks": [
@@ -79,9 +79,23 @@
    "vwap": 672.59,
    "pos": 0,
    "segnale": 0
+  },
+  {
+   "m": 840,
+   "close": 668.23,
+   "up": 682.19,
+   "dn": 668.88,
+   "vwap": 672.38,
+   "pos": 0,
+   "segnale": -1
   }
  ],
- "n_entry": 0,
+ "n_entry": 1,
  "day_peak": 0.0,
- "_n_pushed": 0
+ "_n_pushed": 0,
+ "t_in": 840,
+ "qty": 82,
+ "ext_cancel_at": null,
+ "best": 668.303902,
+ "trail_on": false
 }
