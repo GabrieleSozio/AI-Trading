@@ -1,12 +1,23 @@
 {
  "day": "2026-12-30",
- "pos": -1,
+ "pos": 0,
  "entry": 668.303902,
- "stop_id": "6b5d4959-f400-4f92-9951-68f98bbf6ba0",
- "stop_px": 671.79,
- "last_min": 870,
+ "stop_id": null,
+ "stop_px": null,
+ "last_min": 883,
  "done": false,
- "trades": [],
+ "trades": [
+  {
+   "side": -1,
+   "t_in": 840,
+   "px_in": 668.303902,
+   "t_out": 883,
+   "px_out": 666.3,
+   "qty": 82,
+   "why": "stop sul server",
+   "pnl_usd": 164.32
+  }
+ ],
  "checks": [
   {
    "m": 600,
@@ -100,11 +111,11 @@
   }
  ],
  "n_entry": 1,
- "day_peak": 0.0,
+ "day_peak": 164.32,
  "_n_pushed": 0,
  "t_in": 840,
- "qty": 82,
+ "qty": null,
  "ext_cancel_at": null,
- "best": 666.09,
- "trail_on": false
+ "best": 665.615,
+ "trail_on": true
 }
