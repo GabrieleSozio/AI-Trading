@@ -4,8 +4,8 @@
  "entry": 667.062195,
  "stop_id": null,
  "stop_px": null,
- "last_min": 954,
- "done": false,
+ "last_min": 955,
+ "done": true,
  "trades": [
   {
    "side": -1,
@@ -131,10 +131,24 @@
  ],
  "n_entry": 2,
  "day_peak": 164.32,
- "_n_pushed": 1,
+ "_n_pushed": 2,
  "t_in": 900,
  "qty": null,
  "ext_cancel_at": null,
  "best": 666.36,
- "trail_on": false
+ "trail_on": false,
+ "sip_sim": {
+  "pnl_per_azione": -2.2647,
+  "pnl_usd": -185.71,
+  "trades": [
+   {
+    "side": -1,
+    "t_in": 840,
+    "px_in": 668.38,
+    "t_out": 955,
+    "px_out": 670.6447110281205,
+    "why": "stop"
+   }
+  ]
+ }
 }
