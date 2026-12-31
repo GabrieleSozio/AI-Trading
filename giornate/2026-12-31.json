@@ -4,7 +4,7 @@
  "entry": 659.059756,
  "stop_id": "dfb710a3-45bb-4e36-bad8-42975a2b762c",
  "stop_px": 659.97,
- "last_min": 750,
+ "last_min": 780,
  "done": false,
  "trades": [
   {
@@ -72,6 +72,15 @@
    "vwap": 663.12,
    "pos": 0,
    "segnale": -1
+  },
+  {
+   "m": 780,
+   "close": 658.8,
+   "up": 675.39,
+   "dn": 662.42,
+   "vwap": 662.53,
+   "pos": -1,
+   "segnale": 0
   }
  ],
  "n_entry": 2,
@@ -80,7 +89,7 @@
  "t_in": 750,
  "qty": 82,
  "ext_cancel_at": null,
- "best": 659.059756,
+ "best": 657.02,
  "trail_on": false,
  "day_lock_on": true
 }
