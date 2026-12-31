@@ -4,7 +4,7 @@
  "entry": 659.059756,
  "stop_id": "dfb710a3-45bb-4e36-bad8-42975a2b762c",
  "stop_px": 659.97,
- "last_min": 780,
+ "last_min": 810,
  "done": false,
  "trades": [
   {
@@ -79,6 +79,15 @@
    "up": 675.39,
    "dn": 662.42,
    "vwap": 662.53,
+   "pos": -1,
+   "segnale": 0
+  },
+  {
+   "m": 810,
+   "close": 659.14,
+   "up": 675.84,
+   "dn": 661.97,
+   "vwap": 662.21,
    "pos": -1,
    "segnale": 0
   }
