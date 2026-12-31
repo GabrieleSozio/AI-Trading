@@ -37,3 +37,11 @@
 
 ## 30/12 (flat)
 - Filtri rispettati, ma setup 2 valido (compressione 30' rotta 10:25 con SPY sotto il min di ieri, stop LH 1.6 $ -> +2.3R) bloccato dal solo filtro volume 2x, che in volume basso non può scattare. Sostituito con conferma SPY. Priorità: premere il pulsante quando il setup scritto si verifica.
+
+
+## 31/12 (+122.74, 1 trade)
+- Lettura corretta: C long scartato (SPY confermava), setup 6 long scartato (pullback 1.37 >1.2) -> entrambi sarebbero stati persi. I filtri di contesto (SPY) funzionano.
+- Il trade buono nei trend day lenti è lo short sul LH 5m dopo il rimbalzo (stop LH +0.30 = 0.8-1.0 $), non l'inseguimento della rottura del livello (stop 2+ $). Il filtro 0b "≤0.5 dal livello rotto" mi fa entrare tardi o mai.
+- TARGET: mai a ≤0.2 sopra/sotto un numero tondo o un min/max atteso. 660.15 vs min IEX 660.16 = fill parziale 30/82, resto chiuso 0.36 peggio (-19 $). Target = livello/tondo ∓0.30-0.40 (dati IEX sottostimano gli estremi).
+- La "finestra festiva 9:35-10:30" va decisa dal VOLUME, non dall'orologio: oggi volume della gamba ≥50% delle prime 3 barre -> trend vero fino 11:15.
+- Ancora un wait 3' con setup armato (retest 664.66 alle 10:28) = setup mancato. Quando il prezzo è ≤1 $ da un livello appena rotto: wait 1'.

@@ -122,3 +122,11 @@ Stato: fase 2 -284.20 (35 trade, 12W/23L). Saldo 49718.66, margine 1428.22.
 - SETUP 2 IN REGIME DI VOLUME BASSO (5m <40% delle prime 3): il filtro "barra di rottura ≥2x volume" è SOSTITUITO da "SPY rompe il proprio min/max di seduta (o del range 30') nella stessa barra 5m". Il volume relativo in giornata festiva non arriva mai a 2x: era un filtro che non può scattare. Resto invariato: chiusura 5m oltre il bordo, ingresso entro 0.5 dal bordo, stop LH/HL 5m del range +0.30 (≤1.8, 1 MNQ), target min(1.8R, livello -0.15) o 1.6R in volume basso. (30/12: short 675.47 stop 677.07 -> 671.75 = +2.3R mancato.)
 - Nelle giornate di compressione ≥30' dopo le 10:00: wait 1-2' quando il prezzo è a ≤0.5 dal bordo e SPY è a ≤0.1% dal suo estremo (oggi la rottura è avvenuta in 1 barra e dopo 3' era già 2 $ oltre).
 - 31/12 (ultimo giorno dell'anno, volume festivo): 1 trade, rischio ≤150. Scenari da preparare: C ai livelli (sweep + chiusura 5m dentro) e setup 2 versione volume basso. Livelli da oggi: 677.81 max 30/12, 676.36 open, VWAP ~674.9, 673.87/673.30, 671.75/671.29 min.
+
+
+## REVISIONE 31/12 – modifiche operative (dal 04/01/2027)
+Stato: fase 2 -161.46 (36 trade, 13W/23L, 36%, PF ~0.90). Saldo 49841.40, margine 1550.96, mancano 3158.60 a 53000. Coerenza: giorno migliore 310 -> ok.
+- SETUP 7 (in prova, 1W 31/12 + 22/12 a posteriori come setup 5): LH/HL 5m IN TREND DAY. Condizioni: ≥5 barre 5m con estremi decrescenti (crescenti), ≥1 livello dei giorni precedenti rotto, SPY a nuovo estremo a ogni gamba, volume della gamba ≥50% delle prime 3 barre. Rimbalzo ≤1.5 $ che chiude una barra 5m con max (min) sotto il LH precedente -> ingresso alla prima 1m che riparte nel verso del trend. Stop = LH 5m +0.30 (≤1.2 $; ≤0.9 -> 2 MNQ se margine ≥1.500). Target = livello strutturale/tondo successivo -0.35 se ≥1.8R, altrimenti 1.8R. Sostituisce l'ingresso 0b "≤0.5 dal livello rotto" quando quello è già lontano.
+- TARGET: sempre 0.30-0.40 prima di un tondo o di un livello (mai 0.15).
+- Finestra in giornata festiva/volume basso: decisa dal volume della gamba (≥50% prime 3 barre = trend valido anche dopo 10:30), non dall'ora.
+- Dal 04/01: max 2 trade/giorno, rischio ≤150 $/trade, perdita max giorno 250 $. Setup armato -> wait 1'.

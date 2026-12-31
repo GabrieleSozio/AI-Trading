@@ -266,3 +266,16 @@ Flat nelle ultime sedute festive: 23/12, 29/12, 30/12. Su 3 giornate festive fla
 ## STATO dopo 30/12
 Cumulato fase 2: -284.20 | Trade 35 | W/L 12/23 (34%) | media W ~+165.6 (tot ~+1986.6) | media L ~-101.2 (tot ~-2327.8) | PF ~0.85 | Saldo 49718.66 | min 48290.44 | margine 1428.22 | mancano 3281.34 a 53000.
 Flat con setup scattato e mancato (stima a posteriori): 12/11 ~+265, 16/11 ~+280, 23/12 ~+200, 28/12 C ~+265, 30/12 ~+300 = ~+1310 non incassati. Più del totale delle perdite da filtri violati. Il collo di bottiglia ora è l'ESECUZIONE dei setup validi, non la selezione.
+
+
+31/12 | 0b-variante / LH 5m in trend day (filtro "≤0.5 dal livello" = NO, dichiarato) | short 1 | 662.02 10:46 | 662.85 (LH 5m 10:40 662.55 +0.30; ~80 $) | 30 az. target 660.15 + 52 az. a mano 660.51 (11:14) | +122.74 | ~+1.86/-0.5 | target a 0.01 dal min IEX 660.16 -> fill parziale; target messo SOPRA il tondo 660 di soli 0.15 (andava 660.35-660.45)
+Contesto 31/12: gap -0.26%, ultimo giorno dell'anno. Drive giù 668.30->664.35 (9:45) con SPY nuovi min, rimbalzo a 667.61 (9:55), poi discesa a scalini 10:05-11:15 con LH 5m decrescenti, 664.35/663.33 rotti, SPY nuovi min a ogni gamba, volume gamba 50%+ delle prime 3 barre (NON drift festivo). Min 660.16 alle 11:12.
+Mancati: setup 6 short retest 664.66 respinto 10:28 (ero in wait 3'), chiusura 5m sotto 663.33 alle 10:35 (0.66 oltre, stop 2.3 -> giusto saltarlo).
+Giornata 31/12: +122.74. Saldo 49841.40.
+
+## STATO dopo 31/12 (sostituisce i precedenti)
+Cumulato fase 2: -161.46 (saldo 49841.40 - inizio 50002.86) | Trade 36 | W/L 13/23 (36%) | media W ~+162 | media L ~-101 | PF ~0.90 | min 48290.44 | margine 1550.96 | mancano 3158.60 a 53000.
+NB: i totali W/L delle righe precedenti differiscono di ~57 $ dal cumulato da saldo (errore vecchio, ≤13/11). Fa fede il SALDO.
+Settimana 28-31/12: 28/12 -100.87, 29/12 0 (nessun trade), 30/12 flat, 31/12 +122.74 = +21.87.
+Per setup: trend day 0/0b (+variante LH) 3W/2L (+472) | rottura range dopo 10:15 6W/6L (-11) | sweep&reclaim/V/C 2W/3L (+326) | setup 6 retest 1W (+94) | setup 0 festivo 28/12 0W/1L (-101) | resto invariato (sospesi).
+Trade con un filtro violato vinto: 31/12 (1° caso). Non cambia la statistica: il filtro violato era di posizione, non di struttura (stop strutturale OK, SPY OK).

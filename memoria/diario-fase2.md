@@ -48,3 +48,24 @@ S3 C LONG su gap fill: discesa a 674.7-676.5 con sweep di 676.55 o 674.69 + chiu
 Seduta: open 676.36 (gap +0.25%), 9:30-10:27 range 675.02-677.81 poi compressione 675.87-677.02 (10:00-10:27), volume 5m 15-30% dell'apertura. 10:28 rottura ribassista: 674.69/673.30/673.04/672.20 cadono in 8', SPY nuovi min (rotto min ieri 734.55). Min 671.75 alle 10:37, martello 5m 10:35 (close 673.53), poi base 671.75-673.87 fino 11:08 e nuovo min 671.29 alle 11:14 a volume minimo.
 Perché flat (filtri, non paura): S1/S2 mai attivati (max 677.81, mai vicino a 679.3). S3 C long: nessuno sweep di 674.69 prima delle 10:30. Rottura 10:25-10:30: barra 5m 10:25 chiusa 675.47 (0.4 sotto il bordo) con volume 1.08x la media 6 barre (<2x) -> setup 2 non valido; barra 10:30 1.7x ma già 2.2 $ oltre il bordo. Retest setup 6: pullback 1.83 $ >1.2. Long al martello: SPY a nuovi min (filtro). Short sulla rottura 671.75 alle 11:10: stop LH 5m 11:00 +0.30 = 1.97 $ >1.8.
 Mancato a posteriori: short 675.47 (close 10:25) stop 677.07 (LH 10:24 +0.30, 1.6 $) -> min 671.75 = +3.7 $ = 2.3R (~+300 con 1 MNQ). Unico filtro che lo bloccava: volume barra di rottura 2x.
+
+## 31/12 – PIANO (ultimo giorno dell'anno, volume festivo)
+PM QQQ 667.78 (gap -0.26% su close 669.51; PM min 664.83) -> nessuna direzione, niente setup 0. Nessuna notizia rilevante. SPY close 729.58, min 30/12 726.96, PM 727.8.
+Livelli: 673.04-673.30 | 671.07 (max 15:45 ieri)/671.29 | 669.51 close/669.15 | 667.78 PM max | 666.41 min 23/12 | 665.44 min 30/12 | 664.83 PM min | 663.33-663.36 min 18-22/12.
+S1 C LONG: sweep 665.44/664.83 (o 666.41) + chiusura 5m di nuovo sopra, SPY senza nuovo min (726.96) -> long, stop min IEX -0.30 (≤1.85), target VWAP/669.5 se ≥1.5R.
+S2 C SHORT su gap fill: salita a 669.5-671.1 con sweep + chiusura 5m di nuovo sotto, SPY senza nuovo max -> short, stop max IEX +0.30, target VWAP.
+S3 setup 6/2 vol. basso: chiusura 5m oltre 669.51 (o sotto 664.83) con SPY a nuovi estremi -> retest entro 0.5 con HL/LH 5m, stop swing ∓0.30 (≤1.2 per setup 6, ≤1.8 setup 2), target 1.6R.
+1 trade (2° solo scenario opposto pre-scritto dopo stop), rischio ≤150, finestra 9:35-10:30.
+
+## 31/12 – RISULTATO +122.74 (1 trade)
+Seduta: open 668.30, drive giù a 664.35 (9:45) con SPY nuovi min (C long 665.44 scartato giusto: SPY confermava). Rimbalzo 9:55 a 667.61 (pullback 1.37 >1.2 -> setup 6 long scartato, poi tornato al VWAP: giusto). Discesa a scalini 10:05-11:15 con LH 5m decrescenti, rotti 664.35/663.33 con SPY nuovi min.
+Mancati per ingresso esteso: retest 664.66 respinto 10:28 (setup 6 short, ero in wait 3'), chiusura 5m sotto 663.33 alle 10:35 (0.66 oltre il livello, stop 2.3).
+Trade: short 662.02 (10:46) dopo LH 5m 10:40 (662.55), stop 662.85 (0.83), target 660.15. Range 661.35-662.55 per 15', poi rottura 11:01, min 660.16 11:12. Target eseguito parzialmente (30/82 az.), resto chiuso a mano a 660.51. +122.74 (~1.8R).
+Nota: era una VARIANTE 0b con filtro "entro 0.5 dal livello dei giorni precedenti" = NO (scritto nella tesi). Vinto. Tracciare: "LH 5m dopo rimbalzo in trend day, stop LH+0.30 ≤1.0" come candidato setup.
+Fase 2: -161.46 (36 trade, 13W/23L). Saldo ~49841.40.
+
+
+## 31/12 – REVISIONE
+Positivo: lettura giusta (due long scartati per SPY/pullback e poi persi dal mercato), stop strutturale su LH 5m mai minacciato, 1 trade come da regola festiva.
+Negativo: target a 0.01 dal min reale (fill parziale, -19 $ sul resto); retest 664.66 delle 10:28 mancato per wait 3'; trade fuori dalla finestra 10:30 e con filtro 0b violato (vinto, ma non è un merito del processo: va codificato -> setup 7).
+Fase 2: -161.46. Prossima seduta 04/01/2027 (01/01 chiuso). Obiettivo: +1 trade conforme al giorno, target ∓0.35 dai livelli, wait 1' con setup armato.
