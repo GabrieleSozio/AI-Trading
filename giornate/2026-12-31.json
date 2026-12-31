@@ -4,7 +4,7 @@
  "entry": 659.059756,
  "stop_id": null,
  "stop_px": null,
- "last_min": 813,
+ "last_min": 840,
  "done": false,
  "trades": [
   {
@@ -100,11 +100,20 @@
    "vwap": 662.21,
    "pos": -1,
    "segnale": 0
+  },
+  {
+   "m": 840,
+   "close": 659.29,
+   "up": 675.65,
+   "dn": 662.16,
+   "vwap": 661.93,
+   "pos": 0,
+   "segnale": 0
   }
  ],
  "n_entry": 2,
  "day_peak": 298.45,
- "_n_pushed": 1,
+ "_n_pushed": 2,
  "t_in": 750,
  "qty": null,
  "ext_cancel_at": null,
